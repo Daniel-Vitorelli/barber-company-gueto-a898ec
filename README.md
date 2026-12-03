@@ -1,2 +1,3 @@
-# barber-company-gueto-a898ec
-Barbearia em Parque Vitoria Regia, Sorocaba - site oficial
+# Barber Company Gueto
+
+Site gerado com dados publicos do Google Maps. Layout: Barbearia.
